@@ -1,0 +1,6 @@
+{
+  "name": "Gestune",
+  "description": "AI Gesture Controlled Music Player with futuristic glassmorphism UI, interactive gesture recognition simulator, audio playback, and playlist management.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
